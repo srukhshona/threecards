@@ -1,0 +1,119 @@
+.card1{
+    width: 500px;
+    height: 420px;
+    border: none;
+    box-shadow: 0 0 5px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+}
+.card1:hover .circle{
+    background: radial-gradient(violet, rgb(238, 137, 153));
+}
+.card1::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 5px;
+    width: 0;
+    background: radial-gradient(red, orange, red);
+    transition: all .7s ease;
+}
+.card1:hover::after{
+    width: 500px;
+}
+.card2::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 5px;
+    width: 0;
+    background: radial-gradient(red, orange, red);
+    transition: all .7s ease;
+}
+.card2:hover::after{
+    width: 500px;
+}
+.card3::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 5px;
+    width: 0;
+    background: radial-gradient(red, orange, red);
+    transition: all .7s ease;
+}
+.card3:hover::after{
+    width: 500px;
+}
+.card2{
+    width: 500px;
+    height: 420px;
+    border: none;
+    box-shadow: 0 0 5px;
+    margin-left: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+}
+.card2:hover .circle{
+    background: radial-gradient(violet, rgb(238, 137, 153));
+}
+.card3{
+    width: 500px;
+    height: 420px;
+    border: none;
+    box-shadow: 0 0 5px;
+    margin-left: 1080px;
+    margin-top: -500px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+}
+.card3:hover .circle{
+    background: radial-gradient(violet, rgb(238, 137, 153));
+}
+.card1 img{
+    width: 500px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.card2 img{
+    width: 500px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.card3 img{
+    width: 500px;
+    height: 335px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+#title{
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-left: 25px;
+}
+#lorem{
+    font-size: 15px;
+    font-weight: 400;
+    color: rgb(50, 49, 49);
+    margin-left: 25px;
+    margin-top: -5px;
+}
+.circle{
+    border-radius: 50%;
+    width: 300px;
+    height: 150px;
+    filter: blur(30px);
+    margin-left: 90px;
+    margin-top: -30px;
+    background: transparent;
+}
